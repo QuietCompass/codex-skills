@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-skills",
+  "version": "1.1.0",
+  "description": "Reusable Codex skills for critical article reading and local LX Music / Spotify playlist sorting.",
+  "repository": "https://github.com/QuietCompass/codex-skills",
+  "keywords": [
+    "reading",
+    "research",
+    "hacker-news",
+    "critical-thinking",
+    "lxmusic",
+    "spotify",
+    "playlist"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex Skills",
+        "shortDescription": "Reusable personal Codex skills",
+        "longDescription": "A personal collection of reusable Codex skills. Currently includes critical-blog-reader: reconstruct article reasoning, compare substantive Hacker News discussions, and synthesize conclusions with evidence and scope limits. Defaults to moderately detailed Chinese prose and adapts to the user’s language. Requires the host’s web search and reading tools; provides no separate MCP service. Includes lxmusic-playlist-sort for full TXT export, import failure reconciliation, and restoring Spotify sort order to original LX Music metadata. Playlist helpers use local Python 3; personal mappings and run snapshots are stored separately and are not bundled.",
+        "category": "Productivity",
+        "capabilities": [
+          "Article reasoning analysis",
+          "Hacker News discussion synthesis",
+          "Evidence assessment",
+          "LX Music playlist export and sort restoration"
+        ],
+        "defaultPrompt": [
+          "Analyze this article and its Hacker News discussion.",
+          "Explain the author’s logic and compare the strongest objections.",
+          "Use $lxmusic-playlist-sort to export my LX Music playlist and restore its sorted Spotify order."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "developerName": "QuietCompass"
+      },
+      "publication": {
+        "release_notes": "Add lxmusic-playlist-sort with local Python helpers, offline tests, complete TXT export, import mapping repair, and metadata-preserving LX restore. Personal playlist data is not bundled."
+      }
+    }
+  },
+  "author": {
+    "name": "QuietCompass"
+  }
+}

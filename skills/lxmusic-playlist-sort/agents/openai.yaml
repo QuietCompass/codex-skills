@@ -1,0 +1,4 @@
+interface:
+  display_name: "LX Music 歌单排序"
+  short_description: "导出完整歌单、修复 Spotify 匹配并将排序回填到原始 LX 存档"
+  default_prompt: "使用 $lxmusic-playlist-sort 处理这个 LX Music 歌单，导出完整 TXT，并将 Spotify 排序回填，保留原始歌曲信息。"
